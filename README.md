@@ -4,7 +4,7 @@
 An end-to-end data analytics project analyzing pizza sales data to uncover revenue trends, peak ordering periods, and top-performing menu items using PostgreSQL and Power BI.
 
 📊 Dashboard Preview
-
+![Pizza Sales Performance Report](Dashboard_Screenshot.png)
 
 🎯 Key Performance Indicators (KPIs)
 
