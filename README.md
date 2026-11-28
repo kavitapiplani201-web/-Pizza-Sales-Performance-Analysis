@@ -12,8 +12,11 @@ An end-to-end data analytics project analyzing pizza sales data to uncover reven
 • Total Revenue: $817.62K
 
 • Total Orders: 21,334
+
 • Average Order Value (AOV): $38.32
+
 • Total Pizzas Sold: 49,559
+
 • Average Pizzas Per Order: 2.32
 
 🔍 Key Business Insights
